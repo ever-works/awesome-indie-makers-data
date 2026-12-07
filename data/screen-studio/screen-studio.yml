@@ -1,0 +1,9 @@
+name: "Screen Studio"
+description: "Mac screen recorder that adds automatic zoom, cursor smoothing and backgrounds."
+source_url: "https://screen.studio/"
+category: "Design & Media"
+tags:
+  - "mac-app"
+icon_url: "https://icons.duckduckgo.com/ip3/screen.studio.ico"
+markdown: "## Links\n\n- Website: <https://screen.studio/>\n"
+updated_at: "2026-12-07 17:26"

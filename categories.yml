@@ -1,0 +1,22 @@
+- id: developer-tools
+  name: "Developer Tools"
+- id: productivity
+  name: "Productivity"
+- id: marketing-and-seo
+  name: "Marketing & SEO"
+- id: ai-tools
+  name: "AI Tools"
+- id: design-and-media
+  name: "Design & Media"
+- id: analytics
+  name: "Analytics"
+- id: finance-and-business
+  name: "Finance & Business"
+- id: writing-and-content
+  name: "Writing & Content"
+- id: education
+  name: "Education"
+- id: communication
+  name: "Communication"
+- id: other-software
+  name: "Other Software"

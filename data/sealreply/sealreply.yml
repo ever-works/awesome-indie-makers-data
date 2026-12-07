@@ -1,0 +1,9 @@
+name: "SealReply"
+description: "Live chat for small website teams with encrypted chat history."
+source_url: "https://www.sealreply.com/"
+category: "Communication"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sealreply.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.sealreply.com/>\n"
+updated_at: "2026-12-07 17:26"

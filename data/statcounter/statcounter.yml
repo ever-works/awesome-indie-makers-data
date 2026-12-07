@@ -1,0 +1,10 @@
+name: "Statcounter"
+description: "Web traffic analysis service run from Ireland since 1999."
+source_url: "https://statcounter.com/"
+category: "Analytics"
+tags:
+  - "freemium"
+  - "web-analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/statcounter.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://statcounter.com/>\n"
+updated_at: "2026-12-07 17:26"

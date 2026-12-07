@@ -1,0 +1,10 @@
+name: "Sendy"
+description: "Self-hosted email newsletter application that sends through Amazon SES."
+source_url: "https://sendy.co/"
+category: "Marketing & SEO"
+tags:
+  - "self-hosted"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/sendy.co.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://sendy.co/>\n"
+updated_at: "2026-12-07 17:26"

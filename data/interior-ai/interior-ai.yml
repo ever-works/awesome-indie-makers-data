@@ -1,0 +1,9 @@
+name: "Interior AI"
+description: "Generates redesigned room images from a photo of an existing room."
+source_url: "https://interiorai.com/"
+category: "AI Tools"
+tags:
+  - "image-generation"
+icon_url: "https://icons.duckduckgo.com/ip3/interiorai.com.ico"
+markdown: "## Links\n\n- Website: <https://interiorai.com/>\n"
+updated_at: "2026-12-07 17:26"

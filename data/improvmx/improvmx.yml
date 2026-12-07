@@ -1,0 +1,9 @@
+name: "ImprovMX"
+description: "Free email forwarding for custom domains with optional paid plans."
+source_url: "https://improvmx.com/"
+category: "Communication"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/improvmx.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://improvmx.com/>\n"
+updated_at: "2026-12-07 17:26"

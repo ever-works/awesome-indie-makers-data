@@ -1,0 +1,9 @@
+name: "Overcast"
+description: "Podcast player for iPhone with audio effects like Smart Speed."
+source_url: "https://overcast.fm/"
+category: "Other Software"
+tags:
+  - "podcasts"
+icon_url: "https://icons.duckduckgo.com/ip3/overcast.fm.ico"
+markdown: "## Links\n\n- Website: <https://overcast.fm/>\n"
+updated_at: "2026-12-07 17:26"

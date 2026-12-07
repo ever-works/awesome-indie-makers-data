@@ -1,0 +1,8 @@
+name: "KeePassXC"
+description: "Open-source password manager that stores vaults locally."
+source_url: "https://keepassxc.org/"
+category: "Other Software"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/keepassxc.org.ico"
+markdown: "## Links\n\n- Website: <https://keepassxc.org/>\n"
+updated_at: "2026-12-07 17:26"

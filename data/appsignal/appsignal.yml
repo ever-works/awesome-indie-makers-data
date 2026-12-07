@@ -1,0 +1,10 @@
+name: "AppSignal"
+description: "Monitoring service that tracks errors and application performance in Ruby, Elixir, Node.js and Python apps, with a free starting tier."
+source_url: "https://www.appsignal.com/"
+category: "Developer Tools"
+tags:
+  - "freemium"
+  - "error-tracking"
+icon_url: "https://icons.duckduckgo.com/ip3/www.appsignal.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.appsignal.com/>\n"
+updated_at: "2026-12-07 17:26"

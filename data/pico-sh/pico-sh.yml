@@ -1,0 +1,9 @@
+name: "pico.sh"
+description: "Small hosted services for publishing blogs, pastes and sites over SSH."
+source_url: "https://pico.sh/"
+category: "Writing & Content"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pico.sh.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pico.sh/>\n- Repository: <https://github.com/picosh/pico>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,8 @@
+name: "Shields.io"
+description: "Service that generates metadata badges for README files and websites."
+source_url: "https://shields.io/"
+category: "Developer Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/shields.io.ico"
+markdown: "## Links\n\n- Website: <https://shields.io/>\n"
+updated_at: "2026-12-07 17:26"

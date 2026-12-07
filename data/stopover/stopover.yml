@@ -1,0 +1,9 @@
+name: "Stopover"
+description: "Multi-city trip planner that prices different city orders."
+source_url: "https://flystopover.com/"
+category: "Other Software"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/flystopover.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://flystopover.com/>\n"
+updated_at: "2026-12-07 17:26"

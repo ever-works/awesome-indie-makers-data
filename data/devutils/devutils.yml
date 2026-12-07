@@ -1,0 +1,9 @@
+name: "DevUtils"
+description: "Offline toolbox of developer utilities such as formatters, converters and encoders."
+source_url: "https://devutils.com/"
+category: "Developer Tools"
+tags:
+  - "mac-app"
+icon_url: "https://icons.duckduckgo.com/ip3/devutils.com.ico"
+markdown: "## Links\n\n- Website: <https://devutils.com/>\n"
+updated_at: "2026-12-07 17:26"

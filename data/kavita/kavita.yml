@@ -1,0 +1,10 @@
+name: "Kavita"
+description: "Self-hosted server for reading comics, manga and books."
+source_url: "https://www.kavitareader.com/"
+category: "Other Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.kavitareader.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.kavitareader.com/>\n- Repository: <https://github.com/Kareadita/Kavita>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

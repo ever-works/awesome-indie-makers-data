@@ -1,0 +1,9 @@
+name: "Tot"
+description: "Small Mac and iOS app that holds seven colour-coded text dots for quick notes."
+source_url: "https://tot.rocks/"
+category: "Productivity"
+tags:
+  - "mac-app"
+icon_url: "https://icons.duckduckgo.com/ip3/tot.rocks.ico"
+markdown: "## Links\n\n- Website: <https://tot.rocks/>\n"
+updated_at: "2026-12-07 17:26"

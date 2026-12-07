@@ -1,0 +1,10 @@
+name: "Formspark"
+description: "Form backend for static websites that collects submissions without server code."
+source_url: "https://formspark.io/"
+category: "Productivity"
+tags:
+  - "api"
+  - "forms"
+icon_url: "https://icons.duckduckgo.com/ip3/formspark.io.ico"
+markdown: "## Links\n\n- Website: <https://formspark.io/>\n"
+updated_at: "2026-12-07 17:26"

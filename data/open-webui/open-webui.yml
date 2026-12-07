@@ -1,0 +1,10 @@
+name: "Open WebUI"
+description: "Self-hosted web interface for chatting with local and hosted language models."
+source_url: "https://openwebui.com/"
+category: "AI Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/openwebui.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://openwebui.com/>\n- Repository: <https://github.com/open-webui/open-webui>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:26"

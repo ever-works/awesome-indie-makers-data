@@ -1,0 +1,10 @@
+name: "Tower"
+description: "Graphical Git client for Mac and Windows."
+source_url: "https://www.git-tower.com/"
+category: "Developer Tools"
+tags:
+  - "freemium"
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/www.git-tower.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.git-tower.com/>\n"
+updated_at: "2026-12-07 17:26"

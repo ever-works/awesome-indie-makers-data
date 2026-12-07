@@ -1,0 +1,9 @@
+name: "Numi"
+description: "Text-based calculator that handles units, currencies and variables."
+source_url: "https://numi.app/"
+category: "Productivity"
+tags:
+  - "mac-app"
+icon_url: "https://icons.duckduckgo.com/ip3/numi.app.ico"
+markdown: "## Links\n\n- Website: <https://numi.app/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Bear Blog"
+description: "Minimalist blogging platform with no tracking and a free tier."
+source_url: "https://bearblog.dev/"
+category: "Writing & Content"
+tags:
+  - "blogging"
+icon_url: "https://icons.duckduckgo.com/ip3/bearblog.dev.ico"
+markdown: "## Links\n\n- Website: <https://bearblog.dev/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,8 @@
+name: "Joplin"
+description: "Open-source note-taking app with Markdown and end-to-end encrypted sync."
+source_url: "https://joplinapp.org/"
+category: "Productivity"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/joplinapp.org.ico"
+markdown: "## Links\n\n- Website: <https://joplinapp.org/>\n"
+updated_at: "2026-12-07 17:26"

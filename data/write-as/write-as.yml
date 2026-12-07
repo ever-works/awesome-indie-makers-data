@@ -1,0 +1,10 @@
+name: "Write.as"
+description: "Minimalist publishing platform for writers."
+source_url: "https://write.as/"
+category: "Writing & Content"
+tags:
+  - "freemium"
+  - "blogging"
+icon_url: "https://icons.duckduckgo.com/ip3/write.as.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://write.as/>\n"
+updated_at: "2026-12-07 17:26"

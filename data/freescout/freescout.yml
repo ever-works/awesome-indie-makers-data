@@ -1,0 +1,10 @@
+name: "FreeScout"
+description: "Self-hosted help desk and shared mailbox, an open-source alternative to Help Scout."
+source_url: "https://freescout.net/"
+category: "Communication"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/freescout.net.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://freescout.net/>\n- Repository: <https://github.com/freescout-help-desk/freescout>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Cryptomator"
+description: "Open-source client-side encryption for files stored in cloud services."
+source_url: "https://cryptomator.org/"
+category: "Other Software"
+tags:
+  - "open-source"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/cryptomator.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cryptomator.org/>\n- Repository: <https://github.com/cryptomator/cryptomator>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Gifski"
+description: "Converts video to high-quality GIF animations on Mac."
+source_url: "https://gif.ski/"
+category: "Design & Media"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/gif.ski.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gif.ski/>\n- Repository: <https://github.com/sindresorhus/Gifski>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

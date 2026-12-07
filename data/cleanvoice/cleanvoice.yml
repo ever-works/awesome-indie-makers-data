@@ -1,0 +1,10 @@
+name: "Cleanvoice"
+description: "Removes filler words and mouth sounds from audio recordings."
+source_url: "https://cleanvoice.ai/"
+category: "AI Tools"
+tags:
+  - "freemium"
+  - "podcasts"
+icon_url: "https://icons.duckduckgo.com/ip3/cleanvoice.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://cleanvoice.ai/>\n"
+updated_at: "2026-12-07 17:26"

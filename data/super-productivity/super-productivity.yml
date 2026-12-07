@@ -1,0 +1,10 @@
+name: "Super Productivity"
+description: "Open-source to-do app with time tracking and issue tracker integrations."
+source_url: "https://super-productivity.com/"
+category: "Productivity"
+tags:
+  - "open-source"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/super-productivity.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://super-productivity.com/>\n- Repository: <https://github.com/johannesjo/super-productivity>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

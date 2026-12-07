@@ -1,0 +1,9 @@
+name: "Mailmeteor"
+description: "Mail merge tool for sending personalised email from Gmail and Google Sheets."
+source_url: "https://mailmeteor.com/"
+category: "Marketing & SEO"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/mailmeteor.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://mailmeteor.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "NodeBB"
+description: "Open-source forum platform built on Node.js."
+source_url: "https://nodebb.org/"
+category: "Communication"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nodebb.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nodebb.org/>\n- Repository: <https://github.com/NodeBB/NodeBB>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

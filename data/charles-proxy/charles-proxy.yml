@@ -1,0 +1,9 @@
+name: "Charles Proxy"
+description: "HTTP proxy and monitor for viewing and rewriting requests between a machine and the internet."
+source_url: "https://www.charlesproxy.com/"
+category: "Developer Tools"
+tags:
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/www.charlesproxy.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.charlesproxy.com/>\n"
+updated_at: "2026-12-07 17:26"

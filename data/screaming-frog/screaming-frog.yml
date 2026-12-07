@@ -1,0 +1,9 @@
+name: "Screaming Frog"
+description: "Desktop website crawler for technical SEO audits."
+source_url: "https://www.screamingfrog.co.uk/"
+category: "Marketing & SEO"
+tags:
+  - "seo"
+icon_url: "https://icons.duckduckgo.com/ip3/www.screamingfrog.co.uk.ico"
+markdown: "## Links\n\n- Website: <https://www.screamingfrog.co.uk/>\n"
+updated_at: "2026-12-07 17:26"

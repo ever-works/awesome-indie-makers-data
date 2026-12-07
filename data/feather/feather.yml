@@ -1,0 +1,10 @@
+name: "Feather"
+description: "Blog builder that turns Notion pages into a published blog, with no coding or design work needed."
+source_url: "https://feather.so/"
+category: "Writing & Content"
+tags:
+  - "freemium"
+  - "blogging"
+icon_url: "https://icons.duckduckgo.com/ip3/feather.so.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://feather.so/>\n"
+updated_at: "2026-12-07 17:26"

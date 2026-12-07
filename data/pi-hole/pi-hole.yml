@@ -1,0 +1,10 @@
+name: "Pi-hole"
+description: "Network-wide ad blocker that runs as a DNS sinkhole on your own hardware."
+source_url: "https://pi-hole.net/"
+category: "Other Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/pi-hole.net.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pi-hole.net/>\n- Repository: <https://github.com/pi-hole/pi-hole>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

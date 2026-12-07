@@ -1,0 +1,9 @@
+name: "Shots"
+description: "Web app that builds styled mockups from screenshots."
+source_url: "https://shots.so/"
+category: "Design & Media"
+tags:
+  - "screenshots"
+icon_url: "https://icons.duckduckgo.com/ip3/shots.so.ico"
+markdown: "## Links\n\n- Website: <https://shots.so/>\n"
+updated_at: "2026-12-07 17:26"

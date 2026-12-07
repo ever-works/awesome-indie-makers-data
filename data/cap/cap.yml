@@ -1,0 +1,10 @@
+name: "Cap"
+description: "Open-source screen recorder with instant shareable links."
+source_url: "https://cap.so/"
+category: "Design & Media"
+tags:
+  - "open-source"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/cap.so.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cap.so/>\n- Repository: <https://github.com/CapSoftware/Cap>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

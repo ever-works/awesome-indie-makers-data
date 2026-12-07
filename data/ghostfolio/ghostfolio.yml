@@ -1,0 +1,9 @@
+name: "Ghostfolio"
+description: "Open-source wealth management software for tracking stocks, ETFs and crypto holdings."
+source_url: "https://ghostfol.io/"
+category: "Finance & Business"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/ghostfol.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ghostfol.io/>\n- Repository: <https://github.com/ghostfolio/ghostfolio>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

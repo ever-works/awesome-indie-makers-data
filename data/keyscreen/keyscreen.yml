@@ -1,0 +1,9 @@
+name: "KeyScreen"
+description: "Mac app that displays key presses on screen for recordings."
+source_url: "https://keyscreen.app/"
+category: "Design & Media"
+tags:
+  - "mac-app"
+icon_url: "https://icons.duckduckgo.com/ip3/keyscreen.app.ico"
+markdown: "## Links\n\n- Website: <https://keyscreen.app/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,11 @@
+name: "addy.io"
+description: "Anonymous email alias service that forwards messages to your real inbox."
+source_url: "https://addy.io/"
+category: "Other Software"
+tags:
+  - "open-source"
+  - "freemium"
+  - "privacy"
+icon_url: "https://icons.duckduckgo.com/ip3/addy.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://addy.io/>\n- Repository: <https://github.com/anonaddy/anonaddy>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Shortshort"
+description: "Turns long videos into vertical short clips with captions."
+source_url: "https://www.shortshort.io/"
+category: "Design & Media"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.shortshort.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.shortshort.io/>\n"
+updated_at: "2026-12-07 17:26"

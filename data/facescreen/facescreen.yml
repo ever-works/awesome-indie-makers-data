@@ -1,0 +1,9 @@
+name: "FaceScreen"
+description: "Mac app that shows your webcam as an overlay on screen."
+source_url: "https://facescreen.app/"
+category: "Design & Media"
+tags:
+  - "mac-app"
+icon_url: "https://icons.duckduckgo.com/ip3/facescreen.app.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://facescreen.app/>\n"
+updated_at: "2026-12-07 17:26"

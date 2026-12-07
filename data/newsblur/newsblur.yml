@@ -1,0 +1,11 @@
+name: "NewsBlur"
+description: "Open-source RSS reader that can train filters from stories you like."
+source_url: "https://www.newsblur.com/"
+category: "Productivity"
+tags:
+  - "open-source"
+  - "freemium"
+  - "rss"
+icon_url: "https://icons.duckduckgo.com/ip3/www.newsblur.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.newsblur.com/>\n- Repository: <https://github.com/samuelclay/NewsBlur>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

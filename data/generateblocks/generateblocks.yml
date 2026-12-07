@@ -1,0 +1,9 @@
+name: "GenerateBlocks"
+description: "WordPress block plugin for building layouts with a small set of flexible blocks."
+source_url: "https://generateblocks.com/"
+category: "Developer Tools"
+tags:
+  - "wordpress"
+icon_url: "https://icons.duckduckgo.com/ip3/generateblocks.com.ico"
+markdown: "## Links\n\n- Website: <https://generateblocks.com/>\n"
+updated_at: "2026-12-07 17:26"

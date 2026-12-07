@@ -1,0 +1,9 @@
+name: "Podpage"
+description: "Builds websites for podcasts from their RSS feeds."
+source_url: "https://podpage.com/"
+category: "Other Software"
+tags:
+  - "podcasts"
+icon_url: "https://icons.duckduckgo.com/ip3/podpage.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://podpage.com/>\n"
+updated_at: "2026-12-07 17:26"

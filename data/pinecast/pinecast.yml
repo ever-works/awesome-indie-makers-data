@@ -1,0 +1,9 @@
+name: "Pinecast"
+description: "Podcast hosting and analytics service."
+source_url: "https://pinecast.com/"
+category: "Other Software"
+tags:
+  - "podcasts"
+icon_url: "https://icons.duckduckgo.com/ip3/pinecast.com.ico"
+markdown: "## Links\n\n- Website: <https://pinecast.com/>\n"
+updated_at: "2026-12-07 17:26"

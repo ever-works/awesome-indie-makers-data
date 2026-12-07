@@ -1,0 +1,9 @@
+name: "Keybr"
+description: "Typing practice site that adapts lessons to your weak keys."
+source_url: "https://www.keybr.com/"
+category: "Education"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.keybr.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.keybr.com/>\n- Repository: <https://github.com/aradzie/keybr.com>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

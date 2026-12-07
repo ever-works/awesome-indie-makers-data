@@ -1,0 +1,11 @@
+name: "Pipp"
+description: "Shared inbox for small support teams with built-in AI."
+source_url: "https://pipp.so/"
+category: "Communication"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "support"
+icon_url: "https://icons.duckduckgo.com/ip3/pipp.so.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://pipp.so/>\n"
+updated_at: "2026-12-07 17:26"

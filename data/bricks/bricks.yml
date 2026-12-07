@@ -1,0 +1,10 @@
+name: "Bricks"
+description: "Visual site builder theme for WordPress."
+source_url: "https://bricksbuilder.io/"
+category: "Developer Tools"
+tags:
+  - "freemium"
+  - "wordpress"
+icon_url: "https://icons.duckduckgo.com/ip3/bricksbuilder.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://bricksbuilder.io/>\n"
+updated_at: "2026-12-07 17:26"

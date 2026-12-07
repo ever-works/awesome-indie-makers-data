@@ -1,0 +1,8 @@
+name: "Pinboard"
+description: "Paid bookmarking service with optional page archiving."
+source_url: "https://pinboard.in/"
+category: "Productivity"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/pinboard.in.ico"
+markdown: "## Links\n\n- Website: <https://pinboard.in/>\n"
+updated_at: "2026-12-07 17:26"

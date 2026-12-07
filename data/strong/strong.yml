@@ -1,0 +1,9 @@
+name: "Strong"
+description: "Workout tracker for logging lifts and viewing progress."
+source_url: "https://www.strong.app/"
+category: "Other Software"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.strong.app.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.strong.app/>\n"
+updated_at: "2026-12-07 17:26"

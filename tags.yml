@@ -1,0 +1,48 @@
+- id: ai-powered
+  name: "AI-Powered"
+- id: api
+  name: "API"
+- id: apple-devices
+  name: "Apple Devices"
+- id: blogging
+  name: "Blogging"
+- id: desktop-app
+  name: "Desktop App"
+- id: error-tracking
+  name: "Error Tracking"
+- id: forms
+  name: "Forms"
+- id: freemium
+  name: "Freemium"
+- id: image-generation
+  name: "Image Generation"
+- id: mac-app
+  name: "Mac App"
+- id: monitoring
+  name: "Monitoring"
+- id: open-source
+  name: "Open Source"
+- id: podcasts
+  name: "Podcasts"
+- id: privacy
+  name: "Privacy"
+- id: rss
+  name: "RSS"
+- id: scheduling
+  name: "Scheduling"
+- id: screenshots
+  name: "Screenshots"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: seo
+  name: "SEO"
+- id: social-media
+  name: "Social Media"
+- id: support
+  name: "Support"
+- id: web-analytics
+  name: "Web Analytics"
+- id: web-app
+  name: "Web App"
+- id: wordpress
+  name: "WordPress"

@@ -1,0 +1,8 @@
+name: "Wallabag"
+description: "Self-hostable read-it-later app that saves article text for offline reading."
+source_url: "https://wallabag.org/"
+category: "Productivity"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/wallabag.org.ico"
+markdown: "## Links\n\n- Website: <https://wallabag.org/>\n"
+updated_at: "2026-12-07 17:26"

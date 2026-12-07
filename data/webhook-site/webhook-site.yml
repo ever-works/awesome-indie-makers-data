@@ -1,0 +1,8 @@
+name: "Webhook.site"
+description: "Gives you a unique URL that records incoming HTTP requests so webhooks can be inspected."
+source_url: "https://webhook.site/"
+category: "Developer Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/webhook.site.ico"
+markdown: "## Links\n\n- Website: <https://webhook.site/>\n"
+updated_at: "2026-12-07 17:26"

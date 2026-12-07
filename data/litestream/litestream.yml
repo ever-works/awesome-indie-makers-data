@@ -1,0 +1,9 @@
+name: "Litestream"
+description: "Streams SQLite database changes to cloud storage for continuous backup and restore."
+source_url: "https://litestream.io/"
+category: "Developer Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/litestream.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://litestream.io/>\n- Repository: <https://github.com/benbjohnson/litestream>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:26"

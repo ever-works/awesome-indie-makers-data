@@ -1,0 +1,9 @@
+name: "Perfmatters"
+description: "WordPress plugin for turning off unused scripts and features to speed up pages."
+source_url: "https://perfmatters.io/"
+category: "Developer Tools"
+tags:
+  - "wordpress"
+icon_url: "https://icons.duckduckgo.com/ip3/perfmatters.io.ico"
+markdown: "## Links\n\n- Website: <https://perfmatters.io/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Feedbin"
+description: "Hosted RSS reader with newsletters, search and a public API."
+source_url: "https://feedbin.com/"
+category: "Productivity"
+tags:
+  - "open-source"
+  - "rss"
+icon_url: "https://icons.duckduckgo.com/ip3/feedbin.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://feedbin.com/>\n- Repository: <https://github.com/feedbin/feedbin>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

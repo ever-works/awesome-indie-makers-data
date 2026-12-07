@@ -1,0 +1,12 @@
+name: "Formspree"
+description: "Form backend that handles submissions from static sites."
+source_url: "https://formspree.io/"
+category: "Productivity"
+tags:
+  - "open-source"
+  - "freemium"
+  - "api"
+  - "forms"
+icon_url: "https://icons.duckduckgo.com/ip3/formspree.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://formspree.io/>\n- Repository: <https://github.com/formspree/formspree>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

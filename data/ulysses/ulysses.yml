@@ -1,0 +1,9 @@
+name: "Ulysses"
+description: "Markdown-based writing app for Mac, iPad and iPhone."
+source_url: "https://ulysses.app/"
+category: "Writing & Content"
+tags:
+  - "apple-devices"
+icon_url: "https://icons.duckduckgo.com/ip3/ulysses.app.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://ulysses.app/>\n"
+updated_at: "2026-12-07 17:26"

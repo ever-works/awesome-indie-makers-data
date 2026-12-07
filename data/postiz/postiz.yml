@@ -1,0 +1,11 @@
+name: "Postiz"
+description: "Open-source social media scheduler for many networks."
+source_url: "https://postiz.com/"
+category: "Marketing & SEO"
+tags:
+  - "open-source"
+  - "freemium"
+  - "social-media"
+icon_url: "https://icons.duckduckgo.com/ip3/postiz.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://postiz.com/>\n- Repository: <https://github.com/gitroomhq/postiz-app>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

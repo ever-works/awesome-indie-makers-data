@@ -1,0 +1,9 @@
+name: "Mochi"
+description: "Spaced-repetition flashcard app that uses Markdown cards."
+source_url: "https://mochi.cards/"
+category: "Education"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/mochi.cards.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://mochi.cards/>\n"
+updated_at: "2026-12-07 17:26"

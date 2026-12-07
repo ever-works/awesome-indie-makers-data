@@ -1,0 +1,9 @@
+name: "Tinkerwell"
+description: "Code editor for running PHP and Laravel snippets against a local or remote application."
+source_url: "https://tinkerwell.app/"
+category: "Developer Tools"
+tags:
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/tinkerwell.app.ico"
+markdown: "## Links\n\n- Website: <https://tinkerwell.app/>\n"
+updated_at: "2026-12-07 17:26"

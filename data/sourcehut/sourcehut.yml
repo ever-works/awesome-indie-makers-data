@@ -1,0 +1,8 @@
+name: "SourceHut"
+description: "Software forge with git and Mercurial hosting, build service and mailing lists."
+source_url: "https://sr.ht/"
+category: "Developer Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/sr.ht.ico"
+markdown: "## Links\n\n- Website: <https://sr.ht/>\n"
+updated_at: "2026-12-07 17:26"

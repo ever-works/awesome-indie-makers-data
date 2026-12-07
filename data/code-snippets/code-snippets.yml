@@ -1,0 +1,9 @@
+name: "Code Snippets"
+description: "WordPress plugin for adding PHP and other code snippets without editing theme files."
+source_url: "https://codesnippets.pro/"
+category: "Developer Tools"
+tags:
+  - "wordpress"
+icon_url: "https://icons.duckduckgo.com/ip3/codesnippets.pro.ico"
+markdown: "## Links\n\n- Website: <https://codesnippets.pro/>\n"
+updated_at: "2026-12-07 17:26"

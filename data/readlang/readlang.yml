@@ -1,0 +1,9 @@
+name: "Readlang"
+description: "Language-learning tool that translates words while you read web pages."
+source_url: "https://readlang.com/"
+category: "Education"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/readlang.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://readlang.com/>\n"
+updated_at: "2026-12-07 17:26"

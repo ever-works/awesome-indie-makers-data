@@ -1,0 +1,11 @@
+name: "Miniflux"
+description: "Minimalist, self-hostable RSS reader written in Go."
+source_url: "https://miniflux.app/"
+category: "Productivity"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "rss"
+icon_url: "https://icons.duckduckgo.com/ip3/miniflux.app.ico"
+markdown: "## Details\n\n- Maker: Frédéric Guillot\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://miniflux.app/>\n- Repository: <https://github.com/miniflux/v2>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:26"

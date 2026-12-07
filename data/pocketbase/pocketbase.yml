@@ -1,0 +1,9 @@
+name: "PocketBase"
+description: "Single-file backend with an embedded SQLite database, authentication, file storage and an admin dashboard."
+source_url: "https://pocketbase.io/"
+category: "Developer Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pocketbase.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pocketbase.io/>\n- Repository: <https://github.com/pocketbase/pocketbase>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Fider"
+description: "Open-source platform for collecting and prioritising customer feedback."
+source_url: "https://fider.io/"
+category: "Marketing & SEO"
+tags:
+  - "open-source"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/fider.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://fider.io/>\n- Repository: <https://github.com/getfider/fider>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

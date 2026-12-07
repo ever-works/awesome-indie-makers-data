@@ -1,0 +1,9 @@
+name: "HESK"
+description: "Help desk software that can be self-hosted or used in the cloud."
+source_url: "https://www.hesk.com/"
+category: "Communication"
+tags:
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hesk.com.ico"
+markdown: "## Links\n\n- Website: <https://www.hesk.com/>\n"
+updated_at: "2026-12-07 17:26"

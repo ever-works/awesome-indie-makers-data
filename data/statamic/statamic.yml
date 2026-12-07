@@ -1,0 +1,9 @@
+name: "Statamic"
+description: "Flat-file-capable CMS built on Laravel."
+source_url: "https://statamic.com/"
+category: "Developer Tools"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/statamic.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://statamic.com/>\n"
+updated_at: "2026-12-07 17:26"

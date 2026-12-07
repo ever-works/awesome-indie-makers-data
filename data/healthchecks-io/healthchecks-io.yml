@@ -1,0 +1,11 @@
+name: "Healthchecks.io"
+description: "Monitoring service for cron jobs and scheduled tasks that alerts you when an expected ping does not arrive."
+source_url: "https://healthchecks.io/"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "freemium"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/healthchecks.io.ico"
+markdown: "## Details\n\n- Maker: Pēteris Caune\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://healthchecks.io/>\n- Repository: <https://github.com/healthchecks/healthchecks>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "VoiceInk"
+description: "Open-source Mac app for offline speech-to-text dictation."
+source_url: "https://tryvoiceink.com/"
+category: "AI Tools"
+tags:
+  - "open-source"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/tryvoiceink.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tryvoiceink.com/>\n- Repository: <https://github.com/Beingpax/VoiceInk>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

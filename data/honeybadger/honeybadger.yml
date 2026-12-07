@@ -1,0 +1,10 @@
+name: "Honeybadger"
+description: "Error tracking, uptime and cron monitoring for web applications."
+source_url: "https://www.honeybadger.io/"
+category: "Developer Tools"
+tags:
+  - "error-tracking"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.honeybadger.io.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://www.honeybadger.io/>\n"
+updated_at: "2026-12-07 17:26"

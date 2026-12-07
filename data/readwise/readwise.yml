@@ -1,0 +1,9 @@
+name: "Readwise"
+description: "Collects highlights from books and articles and resurfaces them for review."
+source_url: "https://readwise.io/"
+category: "Productivity"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/readwise.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://readwise.io/>\n"
+updated_at: "2026-12-07 17:26"

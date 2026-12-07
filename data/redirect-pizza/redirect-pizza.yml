@@ -1,0 +1,9 @@
+name: "Redirect.pizza"
+description: "Hosted service for managing domain and URL redirects with HTTPS support."
+source_url: "https://redirect.pizza/"
+category: "Developer Tools"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/redirect.pizza.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://redirect.pizza/>\n"
+updated_at: "2026-12-07 17:26"

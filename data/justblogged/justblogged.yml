@@ -1,0 +1,10 @@
+name: "JustBlogged"
+description: "Hosted blogging platform with a free plan."
+source_url: "https://justblogged.com/"
+category: "Writing & Content"
+tags:
+  - "freemium"
+  - "blogging"
+icon_url: "https://icons.duckduckgo.com/ip3/justblogged.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://justblogged.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Alfred"
+description: "Mac launcher and automation app with workflows, clipboard history and snippets."
+source_url: "https://www.alfredapp.com/"
+category: "Productivity"
+tags:
+  - "mac-app"
+icon_url: "https://icons.duckduckgo.com/ip3/www.alfredapp.com.ico"
+markdown: "## Links\n\n- Website: <https://www.alfredapp.com/>\n"
+updated_at: "2026-12-07 17:26"

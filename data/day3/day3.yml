@@ -1,0 +1,10 @@
+name: "day3"
+description: "Newsletter and transactional email service billed by messages sent."
+source_url: "https://day3.app/"
+category: "Communication"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/day3.app.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://day3.app/>\n"
+updated_at: "2026-12-07 17:26"

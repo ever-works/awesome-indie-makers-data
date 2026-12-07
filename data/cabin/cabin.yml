@@ -1,0 +1,11 @@
+name: "Cabin"
+description: "Privacy-focused web analytics with carbon-footprint reporting for websites."
+source_url: "https://withcabin.com/"
+category: "Analytics"
+tags:
+  - "freemium"
+  - "privacy"
+  - "web-analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/withcabin.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://withcabin.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,11 @@
+name: "ApiFlash"
+description: "Screenshot API based on headless Chrome for capturing web pages."
+source_url: "https://apiflash.com/"
+category: "Developer Tools"
+tags:
+  - "freemium"
+  - "api"
+  - "screenshots"
+icon_url: "https://icons.duckduckgo.com/ip3/apiflash.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://apiflash.com/>\n"
+updated_at: "2026-12-07 17:26"

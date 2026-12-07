@@ -1,0 +1,9 @@
+name: "TablePlus"
+description: "Native database client for PostgreSQL, MySQL, SQLite, Redis and other engines."
+source_url: "https://tableplus.com/"
+category: "Developer Tools"
+tags:
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/tableplus.com.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://tableplus.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,9 @@
+name: "Tailwind CSS"
+description: "Utility-first CSS framework built by a small independent company that also sells UI component kits."
+source_url: "https://tailwindcss.com/"
+category: "Developer Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tailwindcss.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://tailwindcss.com/>\n- Repository: <https://github.com/tailwindlabs/tailwindcss>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

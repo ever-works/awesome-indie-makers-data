@@ -1,0 +1,11 @@
+name: "DocsBot"
+description: "Builds AI chatbots from documentation and knowledge bases."
+source_url: "https://docsbot.ai/"
+category: "AI Tools"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "support"
+icon_url: "https://icons.duckduckgo.com/ip3/docsbot.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://docsbot.ai/>\n"
+updated_at: "2026-12-07 17:26"

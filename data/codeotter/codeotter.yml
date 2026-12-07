@@ -1,0 +1,11 @@
+name: "CodeOtter"
+description: "Self-hosted AI reviewer for pull requests on GitHub, Forgejo and Gitea."
+source_url: "https://codeotter.io/"
+category: "Developer Tools"
+tags:
+  - "self-hosted"
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/codeotter.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://codeotter.io/>\n"
+updated_at: "2026-12-07 17:26"

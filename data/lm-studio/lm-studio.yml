@@ -1,0 +1,10 @@
+name: "LM Studio"
+description: "Desktop app for downloading and running language models on your own computer."
+source_url: "https://lmstudio.ai/"
+category: "AI Tools"
+tags:
+  - "freemium"
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/lmstudio.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://lmstudio.ai/>\n"
+updated_at: "2026-12-07 17:26"

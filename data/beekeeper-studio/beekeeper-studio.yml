@@ -1,0 +1,10 @@
+name: "Beekeeper Studio"
+description: "Cross-platform SQL editor and database manager with a community edition under an open licence."
+source_url: "https://www.beekeeperstudio.io/"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/www.beekeeperstudio.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.beekeeperstudio.io/>\n- Repository: <https://github.com/beekeeper-studio/beekeeper-studio>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "listmonk"
+description: "Free open-source application you host yourself to send newsletters, run mailing lists and deliver transactional email, shipped as one binary."
+source_url: "https://listmonk.app/"
+category: "Marketing & SEO"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/listmonk.app.ico"
+markdown: "## Details\n\n- Maker: Kailash Nadh\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://listmonk.app/>\n- Repository: <https://github.com/knadh/listmonk>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

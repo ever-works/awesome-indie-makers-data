@@ -1,0 +1,8 @@
+name: "Paperkeep"
+description: "Browser extension that downloads subscription invoices and renames them for your accountant."
+source_url: "https://paperkeep.be/"
+category: "Finance & Business"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/paperkeep.be.ico"
+markdown: "## Links\n\n- Website: <https://paperkeep.be/>\n"
+updated_at: "2026-12-07 17:26"

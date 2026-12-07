@@ -1,0 +1,11 @@
+name: "PhotoPrism"
+description: "Self-hosted photo management app that uses AI to tag and find pictures."
+source_url: "https://www.photoprism.app/"
+category: "Other Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.photoprism.app.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.photoprism.app/>\n- Repository: <https://github.com/photoprism/photoprism>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

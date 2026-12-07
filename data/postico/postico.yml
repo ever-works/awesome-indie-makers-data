@@ -1,0 +1,9 @@
+name: "Postico"
+description: "Mac client for browsing and editing PostgreSQL databases."
+source_url: "https://eggerapps.at/postico2/"
+category: "Developer Tools"
+tags:
+  - "mac-app"
+icon_url: "https://icons.duckduckgo.com/ip3/eggerapps.at.ico"
+markdown: "## Links\n\n- Website: <https://eggerapps.at/postico2/>\n"
+updated_at: "2026-12-07 17:26"

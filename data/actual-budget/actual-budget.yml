@@ -1,0 +1,9 @@
+name: "Actual Budget"
+description: "Local-first, open-source personal budgeting app with optional sync."
+source_url: "https://actualbudget.org/"
+category: "Finance & Business"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/actualbudget.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://actualbudget.org/>\n- Repository: <https://github.com/actualbudget/actual>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

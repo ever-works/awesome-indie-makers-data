@@ -1,0 +1,9 @@
+name: "Dash"
+description: "Mac app that stores offline API documentation sets and code snippets."
+source_url: "https://kapeli.com/dash"
+category: "Developer Tools"
+tags:
+  - "mac-app"
+icon_url: "https://icons.duckduckgo.com/ip3/kapeli.com.ico"
+markdown: "## Links\n\n- Website: <https://kapeli.com/dash>\n"
+updated_at: "2026-12-07 17:26"

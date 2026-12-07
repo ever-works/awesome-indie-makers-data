@@ -1,0 +1,11 @@
+name: "Basin"
+description: "Form endpoint service with spam filtering for static sites."
+source_url: "https://usebasin.com/"
+category: "Productivity"
+tags:
+  - "freemium"
+  - "api"
+  - "forms"
+icon_url: "https://icons.duckduckgo.com/ip3/usebasin.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://usebasin.com/>\n"
+updated_at: "2026-12-07 17:26"

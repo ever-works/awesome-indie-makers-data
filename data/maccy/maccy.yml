@@ -1,0 +1,10 @@
+name: "Maccy"
+description: "Lightweight clipboard manager for Mac."
+source_url: "https://maccy.app/"
+category: "Productivity"
+tags:
+  - "open-source"
+  - "mac-app"
+icon_url: "https://icons.duckduckgo.com/ip3/maccy.app.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://maccy.app/>\n- Repository: <https://github.com/p0deje/Maccy>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

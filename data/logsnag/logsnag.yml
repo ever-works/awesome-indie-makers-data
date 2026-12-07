@@ -1,0 +1,9 @@
+name: "LogSnag"
+description: "Tracks events from your product and sends push notifications for them."
+source_url: "https://logsnag.com/"
+category: "Analytics"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/logsnag.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://logsnag.com/>\n"
+updated_at: "2026-12-07 17:26"

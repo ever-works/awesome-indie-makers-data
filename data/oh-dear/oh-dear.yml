@@ -1,0 +1,9 @@
+name: "Oh Dear"
+description: "Monitors uptime, broken links, certificates and scheduled jobs for websites."
+source_url: "https://ohdear.app/"
+category: "Developer Tools"
+tags:
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/ohdear.app.ico"
+markdown: "## Links\n\n- Website: <https://ohdear.app/>\n"
+updated_at: "2026-12-07 17:26"

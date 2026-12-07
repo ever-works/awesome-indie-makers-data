@@ -1,0 +1,9 @@
+name: "Ray"
+description: "Desktop app that displays debug output sent from PHP, JavaScript, Ruby and other languages while you code."
+source_url: "https://myray.app/"
+category: "Developer Tools"
+tags:
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/myray.app.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://myray.app/>\n"
+updated_at: "2026-12-07 17:26"

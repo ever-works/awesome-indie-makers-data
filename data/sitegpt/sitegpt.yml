@@ -1,0 +1,10 @@
+name: "SiteGPT"
+description: "Customer support chatbot trained on a website's content."
+source_url: "https://sitegpt.ai/"
+category: "AI Tools"
+tags:
+  - "freemium"
+  - "support"
+icon_url: "https://icons.duckduckgo.com/ip3/sitegpt.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://sitegpt.ai/>\n"
+updated_at: "2026-12-07 17:26"

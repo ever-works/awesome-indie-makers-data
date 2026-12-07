@@ -1,0 +1,10 @@
+name: "Aider"
+description: "Terminal-based AI pair-programming tool that edits code in a local git repository."
+source_url: "https://aider.chat/"
+category: "AI Tools"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/aider.chat.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://aider.chat/>\n- Repository: <https://github.com/Aider-AI/aider>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:26"

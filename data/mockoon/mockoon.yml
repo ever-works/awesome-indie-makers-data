@@ -1,0 +1,10 @@
+name: "Mockoon"
+description: "Desktop application for running mock REST APIs locally with no account."
+source_url: "https://mockoon.com/"
+category: "Developer Tools"
+tags:
+  - "open-source"
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/mockoon.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mockoon.com/>\n- Repository: <https://github.com/mockoon/mockoon>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

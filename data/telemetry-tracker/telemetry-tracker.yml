@@ -1,0 +1,11 @@
+name: "Telemetry Tracker"
+description: "Self-hostable error tracker for side projects and small teams."
+source_url: "https://telemetry-tracker.com/"
+category: "Developer Tools"
+tags:
+  - "self-hosted"
+  - "freemium"
+  - "error-tracking"
+icon_url: "https://icons.duckduckgo.com/ip3/telemetry-tracker.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://telemetry-tracker.com/>\n"
+updated_at: "2026-12-07 17:26"

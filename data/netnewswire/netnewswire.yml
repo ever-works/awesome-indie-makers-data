@@ -1,0 +1,10 @@
+name: "NetNewsWire"
+description: "Free, open-source RSS reader for Mac and iOS."
+source_url: "https://netnewswire.com/"
+category: "Productivity"
+tags:
+  - "open-source"
+  - "rss"
+icon_url: "https://icons.duckduckgo.com/ip3/netnewswire.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://netnewswire.com/>\n- Repository: <https://github.com/Ranchero-Software/NetNewsWire>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

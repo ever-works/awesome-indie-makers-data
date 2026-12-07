@@ -1,0 +1,9 @@
+name: "TextSniper"
+description: "Mac app that copies text from images, videos and PDFs on screen."
+source_url: "https://textsniper.app/"
+category: "Productivity"
+tags:
+  - "mac-app"
+icon_url: "https://icons.duckduckgo.com/ip3/textsniper.app.ico"
+markdown: "## Links\n\n- Website: <https://textsniper.app/>\n"
+updated_at: "2026-12-07 17:26"

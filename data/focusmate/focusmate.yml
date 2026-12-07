@@ -1,0 +1,9 @@
+name: "Focusmate"
+description: "Online coworking service that pairs you with a partner for a focused session."
+source_url: "https://www.focusmate.com/"
+category: "Productivity"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.focusmate.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.focusmate.com/>\n"
+updated_at: "2026-12-07 17:26"

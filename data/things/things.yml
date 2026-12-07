@@ -1,0 +1,9 @@
+name: "Things"
+description: "Task manager for Mac, iPhone and iPad."
+source_url: "https://culturedcode.com/things/"
+category: "Productivity"
+tags:
+  - "apple-devices"
+icon_url: "https://icons.duckduckgo.com/ip3/culturedcode.com.ico"
+markdown: "## Links\n\n- Website: <https://culturedcode.com/things/>\n"
+updated_at: "2026-12-07 17:26"

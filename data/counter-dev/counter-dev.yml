@@ -1,0 +1,11 @@
+name: "Counter.dev"
+description: "Free, privacy-friendly web analytics for small sites."
+source_url: "https://counter.dev/"
+category: "Analytics"
+tags:
+  - "open-source"
+  - "privacy"
+  - "web-analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/counter.dev.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://counter.dev/>\n- Repository: <https://github.com/ihucos/counter.dev>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

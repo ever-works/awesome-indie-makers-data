@@ -1,0 +1,9 @@
+name: "Flare"
+description: "Error tracking service focused on Laravel and PHP applications."
+source_url: "https://flareapp.io/"
+category: "Developer Tools"
+tags:
+  - "error-tracking"
+icon_url: "https://icons.duckduckgo.com/ip3/flareapp.io.ico"
+markdown: "## Pricing\n\nFree Trial.\n\n## Links\n\n- Website: <https://flareapp.io/>\n"
+updated_at: "2026-12-07 17:26"

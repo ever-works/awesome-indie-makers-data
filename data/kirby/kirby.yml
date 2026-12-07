@@ -1,0 +1,9 @@
+name: "Kirby"
+description: "File-based CMS with a customisable editing panel."
+source_url: "https://getkirby.com/"
+category: "Developer Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/getkirby.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://getkirby.com/>\n- Repository: <https://github.com/getkirby/kirby>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:26"

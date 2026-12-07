@@ -1,0 +1,9 @@
+name: "Clicky"
+description: "Real-time web analytics service with heatmaps and uptime monitoring."
+source_url: "https://clicky.com/"
+category: "Analytics"
+tags:
+  - "web-analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/clicky.com.ico"
+markdown: "## Links\n\n- Website: <https://clicky.com/>\n"
+updated_at: "2026-12-07 17:26"

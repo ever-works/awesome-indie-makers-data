@@ -1,0 +1,11 @@
+name: "Bugsink"
+description: "Self-hostable error tracker that accepts events from Sentry SDKs."
+source_url: "https://www.bugsink.com/"
+category: "Developer Tools"
+tags:
+  - "self-hosted"
+  - "freemium"
+  - "error-tracking"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bugsink.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.bugsink.com/>\n"
+updated_at: "2026-12-07 17:26"

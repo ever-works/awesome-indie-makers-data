@@ -1,0 +1,9 @@
+name: "MindNode"
+description: "Mind-mapping app for Mac, iPhone and iPad."
+source_url: "https://www.mindnode.com/"
+category: "Productivity"
+tags:
+  - "apple-devices"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mindnode.com.ico"
+markdown: "## Links\n\n- Website: <https://www.mindnode.com/>\n"
+updated_at: "2026-12-07 17:26"

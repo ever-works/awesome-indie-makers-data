@@ -1,0 +1,9 @@
+name: "Shotcut"
+description: "Open-source cross-platform video editor."
+source_url: "https://www.shotcut.org/"
+category: "Design & Media"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.shotcut.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.shotcut.org/>\n- Repository: <https://github.com/mltframework/shotcut>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:26"

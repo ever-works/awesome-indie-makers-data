@@ -1,0 +1,8 @@
+name: "Obsidian"
+description: "Note-taking app that stores notes as local Markdown files and links them into a graph."
+source_url: "https://obsidian.md/"
+category: "Productivity"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/obsidian.md.ico"
+markdown: "## Links\n\n- Website: <https://obsidian.md/>\n"
+updated_at: "2026-12-07 17:26"

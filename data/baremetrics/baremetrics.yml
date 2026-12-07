@@ -1,0 +1,9 @@
+name: "Baremetrics"
+description: "Subscription analytics for businesses that bill through Stripe and similar processors."
+source_url: "https://baremetrics.com/"
+category: "Analytics"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/baremetrics.com.ico"
+markdown: "## Details\n\n- Open metrics: https://baremetrics.com/open-startups\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://baremetrics.com/>\n"
+updated_at: "2026-12-07 17:26"
