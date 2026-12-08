@@ -1,18 +1,19 @@
-company_name: "Awesome Indie Makers"
+company_name: Awesome Indie Makers
 content_table: true
 item_name: Item
 items_name: Items
 paging_mode: paging
 copyright_year: 2026
-name: "Awesome Indie Makers"
-initial_prompt: "A curated directory of software products built and run by independent makers and tiny self-funded teams. Categories: Developer Tools, Productivity, Marketing & SEO, AI Tools, Design & Media, Analytics, Finance & Business, Writing & Content, Education, Communication, Other Software. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
-providers:
-  ai: openrouter
-  search: tavily
-  pipeline: agent-pipeline
-  contentExtractor: local-content-extractor
-website_repo: "ever-works/awesome-indie-makers-website"
-company_website: "https://indie-makers.ever.works"
+name: Awesome Indie Makers
+initial_prompt: "A curated directory of software products built and run by
+  independent makers and tiny self-funded teams. Categories: Developer Tools,
+  Productivity, Marketing & SEO, AI Tools, Design & Media, Analytics, Finance &
+  Business, Writing & Content, Education, Communication, Other Software. For
+  every item capture the official website, a short factual description written
+  fresh, the pricing model, and for open-source items the repository and
+  license."
+website_repo: ever-works/awesome-indie-makers-website
+company_website: https://indie-makers.ever.works
 settings:
   categories_enabled: true
   companies_enabled: true
@@ -24,10 +25,11 @@ settings:
   import_max_rows: 500
   homepage:
     hero_enabled: true
-    hero_badge_text: "Indie Makers"
-    hero_title: "Products Built by"
-    hero_title_gradient: "Independent Makers"
-    hero_description: "A curated directory of software products built and run by independent makers and tiny self-funded teams."
+    hero_badge_text: Indie Makers
+    hero_title: Products Built by
+    hero_title_gradient: Independent Makers
+    hero_description: A curated directory of software products built and run by
+      independent makers and tiny self-funded teams.
 pagination:
   type: standard
   itemsPerPage: 12
@@ -37,3 +39,4 @@ custom_menu:
 version: 0.1.0
 activity_sync:
   mode: pull
+deployProvider: cloudflare
