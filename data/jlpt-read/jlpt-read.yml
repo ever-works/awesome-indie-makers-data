@@ -1,0 +1,9 @@
+name: "JLPT Read"
+description: "Graded Japanese reading library for JLPT N5 to N1 learners, with spoken audio, optional furigana, kanji stroke animations and printable worksheets, on the web, iOS and Android."
+source_url: "https://jlptread.com/"
+category: "Education"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/jlptread.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://jlptread.com/>\n- iOS App: <https://apps.apple.com/app/id6831105301>\n"
+updated_at: "2026-12-11 09:30"
