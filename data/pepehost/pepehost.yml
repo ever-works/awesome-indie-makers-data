@@ -8,7 +8,7 @@ icon_url: "https://pepehost.eu/images/pepeLogo.png"
 markdown: |-
   ## Details
 
-  PepeHost is a Minecraft server host that I run on my own as a sole trader, without outside funding. You manage the server in a web panel based on Pterodactyl. It has tabs that install server software, modpacks and plugins for you, and every server also gets SFTP access. Extra ports, for example for Simple Voice Chat or Geyser, can be added in the panel.
+  PepeHost is a Minecraft server host. You manage the server in a web panel based on Pterodactyl. It has tabs that install server software, modpacks and plugins for you, and every server also gets SFTP access. Extra ports, for example for Simple Voice Chat or Geyser, can be added in the panel.
 
   - Basic plans: Falkenstein, Germany
   - Premium plans: AMD Ryzen 9 9950X and Ryzen 7 9700X, Warsaw, Poland
