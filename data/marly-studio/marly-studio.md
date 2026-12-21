@@ -1,6 +1,6 @@
 ## Pricing
 
-Freemium: guests clip up to 4 hours of video a week with no sign-up and a small watermark; paid plans remove the watermark.
+Freemium: 1h/week for guests or 3h/week free with Google sign-in. Free exports have a small watermark; paid plans remove the watermark.
 
 ## Links
 
