@@ -1,0 +1,27 @@
+name: "PepeHost"
+description: "Minecraft server hosting with a web panel, one-click modpacks and plugins, SFTP and Anti-DDoS. Servers in Germany and Poland."
+source_url: "https://pepehost.eu/en/"
+category: "Other Software"
+tags:
+  - "web-app"
+icon_url: "https://pepehost.eu/images/pepeLogo.png"
+markdown: |-
+  ## Details
+
+  PepeHost is a Minecraft server host that I run on my own as a sole trader, without outside funding. You manage the server in a web panel based on Pterodactyl. It has tabs that install server software, modpacks and plugins for you, and every server also gets SFTP access. Extra ports, for example for Simple Voice Chat or Geyser, can be added in the panel.
+
+  - Basic plans: Falkenstein, Germany
+  - Premium plans: AMD Ryzen 9 9950X and Ryzen 7 9700X, Warsaw, Poland
+  - Free test server you can claim in the panel, no card needed
+  - Guides in English, German and Polish
+
+  ## Pricing
+
+  Paid. You top up an account balance and pay for the server from it. Plans start from €0.99 per week, monthly and longer periods are also available. The code PEPEHOST10 adds 10% to a top-up.
+
+  ## Links
+
+  - Website: <https://pepehost.eu/en/>
+  - Guides: <https://pepehost.eu/en/guides/>
+  - Status page: <https://panel.pepehost.pl/status>
+updated_at: "2026-12-21 22:30"
