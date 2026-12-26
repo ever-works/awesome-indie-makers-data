@@ -1,0 +1,9 @@
+name: "VixBid"
+description: "Request-for-quote marketplace for services and B2B supply. A customer describes a job once and up to three companies whose documents were checked open the request and send quotes, compared side by side. Free for customers; first market is Baku."
+source_url: "https://vixbid.com/en/"
+category: "Other Software"
+tags:
+  - "web-app"
+icon_url: "https://icons.duckduckgo.com/ip3/vixbid.com.ico"
+markdown: "## Details\n\nCustomers pick a service (for example renovation, custom furniture, industrial equipment, materials or IT services), describe the job once and follow quotes on a private request tracker. Each request can be opened by at most three companies, and only those companies see the customer's contact details. A company can open requests only after an admin has checked its tax ID or ID document.\n\n- Runs on: Web app (any modern browser), 17 interface languages\n- Maker: UltraTechAI OÜ, a small company in Tallinn, Estonia\n- New platform; the first market is Baku\n\n## Pricing\n\nFree for customers. Companies register free, pay no subscription and pay only for the requests they open (5–120 AZN depending on the field and budget; the price is shown before opening).\n\n## Links\n\n- Website: <https://vixbid.com/en/>\n"
+updated_at: "2026-12-26 10:00"
