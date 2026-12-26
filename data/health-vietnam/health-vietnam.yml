@@ -1,0 +1,10 @@
+name: "Health Vietnam"
+description: "Free 15-language medical directory with 5 installable Agent Skills, a zero-auth Streamable HTTP Remote MCP server, and 16 WHO Asia-Pacific & clinical health calculators."
+source_url: "https://github.com/healthvietnam/healthvietnam.com"
+category: "AI Tools"
+tags:
+  - "ai-powered"
+  - "api"
+  - "web-app"
+icon_url: "https://healthvietnam.com/favicon.ico"
+markdown: "## Details\n\nHealth Vietnam is a free multilingual medical reference directory across 15 languages (8 full web locales plus 7 regional gateways), bundled with 5 installable `SKILL.md` Agent Skills, a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`), and 16 interactive WHO Asia-Pacific & clinical health calculators.\n\n- Agent Skills & docs: published on GitHub under CC-BY-4.0 (`healthvietnam/healthvietnam.com`)\n- MCP endpoint: zero-auth Streamable HTTP (`https://healthvietnam.com/mcp`, `https://healthvietnam.com/.well-known/mcp.json`)\n- Web calculators: client-side BMI (WHO Asia-Pacific), waist-to-height, hypertension, diabetes risk, pregnancy, and kidney function tools\n\n## Pricing\n\nFree to use, with no sign-up or API key required for the Remote MCP server or clinical calculators.\n\n## Links\n\n- Repository: <https://github.com/healthvietnam/healthvietnam.com>\n- Remote MCP endpoint: <https://healthvietnam.com/mcp>\n- Web portal: <https://healthvietnam.com/en>\n"
