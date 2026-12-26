@@ -1,0 +1,10 @@
+name: "BeautyBooks"
+description: "Online booking for beauty salons, barbershops and independent specialists. Clients see services, prices and free times and book in about a minute; the salon manages bookings, staff, services and client messages in one panel. No monthly fee."
+source_url: "https://beautybooks.net/en/"
+category: "Productivity"
+tags:
+  - "web-app"
+  - "scheduling"
+icon_url: "https://icons.duckduckgo.com/ip3/beautybooks.net.ico"
+markdown: "## Details\n\nThe salon adds its services, prices, staff and working hours and gets a public page with free times. Clients book online 24/7 and the salon manages bookings, staff, services and client messages in one panel. A public directory lets clients compare salons by price and opening hours.\n\n- Runs on: Web app (any modern browser), 18 interface languages\n- Maker: UltraTechAI OÜ, a small company in Tallinn, Estonia\n- The platform is new\n\n## Pricing\n\nNo monthly fee and free listing for salons. On a booking made online, 5% is paid online (included in the price, not added on top) and 95% at the salon.\n\n## Links\n\n- Website: <https://beautybooks.net/en/>\n"
+updated_at: "2026-12-26 10:00"
