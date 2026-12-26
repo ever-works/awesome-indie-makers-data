@@ -1,0 +1,9 @@
+name: "LoadExport"
+description: "Road freight exchange for Europe, Türkiye, the South Caucasus and Central Asia. A shipper posts a load, compares offers from carriers by price, truck, licence and insurance dates, and follows the trip on a live map. In a trial period: registration by invite code, 0% platform fee."
+source_url: "https://loadexport.com/"
+category: "Other Software"
+tags:
+  - "web-app"
+icon_url: "https://icons.duckduckgo.com/ip3/loadexport.com.ico"
+markdown: "## Details\n\nShippers post a load and compare offers side by side: price, truck, licence and insurance dates and reviews. A load counts as picked up and delivered only with the 6-digit codes the shipper hands over, and the trip, statuses, CMR, invoice and messages are on one page with a live map. Carriers filter loads by route and truck type and are paid directly by the shipper.\n\n- Runs on: Web app (any modern browser)\n- Maker: UltraTechAI OÜ, a small company in Tallinn, Estonia\n- Trial period: registration is by invite code\n\n## Pricing\n\nPlatform fee 0% during the trial period. Carriers are paid directly by the shipper.\n\n## Links\n\n- Website: <https://loadexport.com/>\n"
+updated_at: "2026-12-26 10:00"
