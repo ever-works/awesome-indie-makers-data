@@ -1,0 +1,9 @@
+name: "Apidly Cloud"
+description: "Managed GPU servers for AI, billed by the second, with an API, CLI and MCP server."
+source_url: "https://apidly.com/"
+category: "Developer Tools"
+tags:
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/apidly.com.ico"
+markdown: "## Details\n\nApidly Cloud provides managed GPU servers for AI work, billed by the second, with an API, a command-line tool and an MCP server.\n\n## Pricing\n\nPaid, prepaid credit from a $10 top-up.\n\n## Links\n\n- Website: <https://apidly.com/>\n"
+updated_at: "2026-12-26 10:00"
