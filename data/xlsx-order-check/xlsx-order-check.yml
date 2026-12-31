@@ -1,0 +1,9 @@
+name: "订单查重 (XLSX Order Check)"
+description: "Compare overlapping Excel exports from one shop offline, count matching orders once and flag conflicting rows. Simplified Chinese."
+source_url: "https://excel-serial-rows.lihaopeng94.chatgpt.site/#shop"
+category: "Finance & Business"
+tags:
+  - "web-app"
+  - "privacy"
+markdown: "## Details\n\nThe site and tool use Simplified Chinese. In a recent desktop version of Chrome, click 免费下载查重工具 and open the downloaded HTML file locally. No account required. Order files stay on your computer.\n\nCombine overlapping .xlsx exports from one shop with matching headers, one sheet per workbook and one row per order. Matching IDs, items and amounts count once. Excel output lists same-ID conflicts with their sources and original row numbers for review, excluding them from totals.\n\nTry the built-in five-row example. Two orders count, one row repeats and two rows need review.\n\n## Pricing\n\nFree. The shop quotes CNY 29 for a separate example using your column names and fictional orders. No payments on the page.\n\n## Links\n\n- Website: <https://excel-serial-rows.lihaopeng94.chatgpt.site/#shop>\n"
+updated_at: "2026-12-31 20:46"
