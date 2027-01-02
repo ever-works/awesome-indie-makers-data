@@ -14,6 +14,6 @@ Free plan. Pro is $5 a month or $36 a year with a 7-day trial, or $59 once for l
 
 ## Links
 
-- Website: <https://pairsubs.com/?utm_source=indie-makers>
+- Website: <https://pairsubs.com/>
 - Chrome Web Store: <https://chromewebstore.google.com/detail/pairsubs-dual-subtitles-f/ifnbcakmhnipjkcdkcigbckjdmglbeej>
 - Firefox add-on: <https://addons.mozilla.org/firefox/addon/pairsubs/>
