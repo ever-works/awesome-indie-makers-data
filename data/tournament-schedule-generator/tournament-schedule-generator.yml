@@ -1,0 +1,11 @@
+name: "Tournament Schedule Generator"
+description: "Web planner for sports days and club tournaments. It turns a list of 4 to 64 teams into a schedule with groups, knockout round, fields, start times and referees, as PDF and Excel."
+source_url: "https://turnierplan.pitufo-holdings.de/en/tournament-schedule-generator/"
+category: "Productivity"
+tags:
+  - "freemium"
+  - "web-app"
+  - "scheduling"
+icon_url: "https://turnierplan.pitufo-holdings.de/zeichen.svg"
+markdown: "## Overview\n\nWeb planner for sports days and club tournaments. It turns a list of 4 to 64 teams into a schedule with groups, knockout round, fields, start times and referees, as PDF and Excel.\n\n## Features\n\n- Group stage, knockout round and third-place match\n- Several fields, rest breaks and an optional latest end time\n- Referees taken from the teams\n- PDF for the wall and an Excel file that calculates the standings\n- Works without an account\n\n## Good to know\n\nThe formulas in the Excel file were tested with Microsoft Excel on Windows and with LibreOffice.\n\n## Pricing\n\nFree for up to 24 teams. Up to 64 teams need a reusable key (one-time payment of €15.97 plus tax). Run by Pitufo Holdings GmbH, Munich, Germany.\n\n## Links\n\n- Website: <https://turnierplan.pitufo-holdings.de/en/tournament-schedule-generator/>\n"
+updated_at: "2027-01-02 07:54"
