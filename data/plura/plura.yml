@@ -1,0 +1,11 @@
+name: "Plura"
+description: "Browser extension that sends one prompt to your own ChatGPT, Claude, Gemini, Perplexity, Grok and DeepSeek accounts and shows the answers side by side."
+source_url: "https://askplura.com/"
+category: "AI Tools"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "privacy"
+icon_url: "https://icons.duckduckgo.com/ip3/askplura.com.ico"
+markdown: "## Details\n\nPlura sends one prompt to ChatGPT, Claude, Gemini, Perplexity, Grok and DeepSeek at the same time and lays the answers out side by side, so you can see which one handles your question best. It uses the accounts you are already signed in to, so there are no API keys or credits.\n\nIt also adds folders, a prompt library, search across every AI and export to Markdown, PDF, JSON or text. Chats stay in your browser.\n\nPlura is not affiliated with OpenAI, Anthropic, Google, Perplexity, xAI or DeepSeek.\n\n- Runs on: Edge, Firefox\n\n## Pricing\n\nFree plan with a daily compare limit. Pro is $9 a month or $59 a year, or $79 once for a lifetime license (first 100, then $99).\n\n## Links\n\n- Website: <https://askplura.com/>\n- Docs: <https://askplura.com/docs>\n"
+updated_at: "2027-01-01 12:00"
