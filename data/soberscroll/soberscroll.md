@@ -14,6 +14,6 @@ Free plan for one device with one app or site plus the adult filter. Paid plans 
 
 ## Links
 
-- Website: <https://soberscroll.com/?utm_source=indie-makers>
-- Download: <https://soberscroll.com/download?utm_source=indie-makers>
+- Website: <https://soberscroll.com/>
+- Download: <https://soberscroll.com/download>
 - Firefox add-on: <https://addons.mozilla.org/firefox/addon/soberscroll-blocker/>
