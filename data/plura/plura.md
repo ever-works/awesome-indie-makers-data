@@ -14,5 +14,5 @@ Free plan with a daily compare limit. Pro is $9 a month or $59 a year, or $79 on
 
 ## Links
 
-- Website: <https://askplura.com/?utm_source=indie-makers>
-- Docs: <https://askplura.com/docs?utm_source=indie-makers>
+- Website: <https://askplura.com/>
+- Docs: <https://askplura.com/docs>
