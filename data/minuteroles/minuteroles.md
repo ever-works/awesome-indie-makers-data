@@ -14,6 +14,6 @@ Free visitors see the first 5 roles of any search, 72 hours after they are found
 
 ## Links
 
-- Website: <https://minuteroles.com/?utm_source=indie-makers>
-- Job feed: <https://minuteroles.com/jobs?utm_source=indie-makers>
-- Hiring index: <https://minuteroles.com/stats?utm_source=indie-makers>
+- Website: <https://minuteroles.com/>
+- Job feed: <https://minuteroles.com/jobs>
+- Hiring index: <https://minuteroles.com/stats>
