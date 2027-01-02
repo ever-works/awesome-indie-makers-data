@@ -1,0 +1,8 @@
+name: "GenPlenty"
+description: "Create an illustration and animate it in the same browser workspace using a motion prompt."
+source_url: "https://genplenty.com/"
+category: "Design & Media"
+tags: ["ai-powered", "image-generation", "web-app"]
+icon_url: "https://raw.githubusercontent.com/CreativeValue/genplenty-mcp/main/assets/genplenty.svg"
+markdown: "## Overview\n\nAn indie maker can generate an illustration from a text prompt, then reuse the image as the opening frame of a short video. The motion prompt can specify a camera move without requiring a new starting illustration.\n\n## Workflow\n\n1. Generate an image or choose an existing still.\n2. Describe how the subject should move.\n3. Select a model and check the estimated credits before rendering.\n\n## Pricing\n\nPaid subscription with credits for generation. See [plans](https://genplenty.com/pricing).\n\n## Links\n\n- [GenPlenty](https://genplenty.com/)\n- [Image to video](https://genplenty.com/image-to-video)\n"
+updated_at: "2027-01-02 10:08"
